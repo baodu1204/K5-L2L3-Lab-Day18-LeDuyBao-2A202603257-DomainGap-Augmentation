@@ -1,0 +1,10 @@
+{
+  "note": "Thử 150 ảnh mô phỏng cùng ảnh thật để so sánh với cấu hình 50 ảnh.",
+  "real": 1,
+  "synth": {"count": 150},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,10 @@
+{
+  "note": "Thử 50 ảnh mô phỏng cùng ảnh thật để đo tác động của lượng synthetic thấp.",
+  "real": 1,
+  "synth": {"count": 50},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
